@@ -1,0 +1,146 @@
+{
+  "name": "Krishna Patil",
+  "title": "Associate Web Developer",
+  "subTitle": "Computer Engineering Graduated & Full-Stack Developer",
+  "aboutText": "I am a Computer Engineering graduate and Associate Web Developer at Algoocean Technologies Pvt Ltd, dedicated to building responsive, high-performance web applications. Specializing in the modern JavaScript ecosystem—specifically React and Next.js—I focus on translating complex design concepts into seamless, user-centric digital experiences. From initial wireframes to production deployment, I contribute to the full software development lifecycle. I leverage HTML5, CSS3, and modern JavaScript (ES6+) to build fluid interfaces while collaborating closely with backend teams to ensure robust API integration and optimal performance.",
+  "aboutDetails": [
+    { "label": "Profile", "value": "Associate Web Developer" },
+    { "label": "Education", "value": "B.E. Computer Engineering (2023)" },
+    { "label": "Location", "value": "Maharashtra, India" },
+    { "label": "Availability", "value": "Open to exciting opportunities" }
+  ],
+  "whatsappNumber": "919898884649",
+  "socialLinks": {
+    "github": "https://github.com",
+    "linkedin": "https://in.linkedin.com/in/krishnapatil-dev",
+    "email": "mailto:engrkrishnapatil@gmail.com"
+  },
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": [
+        "HTML5 & CSS3",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "React.js",
+        "Next.js (App Router)",
+        "CSS Modules",
+        "Responsive Design"
+      ]
+    },
+    {
+      "category": "Backend & Database",
+      "items": ["Node.js", "Express.js", "RESTful APIs", "MongoDB", "MySQL"]
+    },
+    {
+      "category": "Tools & Methodologies",
+      "items": [
+        "Git & GitHub",
+        "Vercel Deployment",
+        "Webpack / Vite",
+        "Postman"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Associate Web Developer",
+      "company": "Algoocean technologies Pvt Ltd.",
+      "location": "A-105, Regency Plaza, Mumbai, Maharashtra 421003. (Remote/Hybrid)",
+      "startDate": "June 16, 2025",
+      "endDate": "Present",
+      "description": [
+        "Develop and maintain high-performance web applications using Next.js.",
+        "Collaborate with UX/UI designers to translate wireframes into pixel-perfect, highly responsive front-end views.",
+        "Optimize website page load speed and layout responsiveness, resulting in improved user engagement metrics.",
+        "Implement secure API integrations and maintain state management logic across complex product modules."
+      ]
+    },
+    {
+      "role": "IT & AUTOMATION EXECUTIVE",
+      "company": "Steam House India",
+      "location": "Plot No. 8108/1 Road No. 02, GIDC, Sachin, Surat, Gujarat 394230",
+      "startDate": "September, 2024",
+      "endDate": "June, 2025",
+      "description": [
+        "Diagnosed and resolved complex network connectivity issues, including Wi-Fi optimization, router configurations, and local network troubleshooting to minimize downtime.",
+        "Provided high-quality remote IT support to end-users and clients via screen-sharing tools, efficiently troubleshooting software, hardware, and OS-related technical glitches.",
+        "Streamlined hardware asset management by maintaining an up-to-date, meticulous inventory sheet tracker for all company PCs, laptops, and IT peripherals.",
+        "Analyzed utility distribution charts to monitor steam production versus client consumption, identifying variances and calculating exact system transmission losses.",
+        "Reconciled client data queries regarding steam usage by cross-referencing production metrics with client-side demand charts to ensure accurate reporting."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BE COMPUTER ENGINEERING",
+      "institution": "MAHAVIR SWAMI COLLEGE OF ENGINEERING AND TECHNOLOGY (GTU)",
+      "location": "BMEF Campus, Bharthana Road, Vesu, Surat, Gujarat 395007, India",
+      "passingYear": "2023 Passout",
+      "description": "Acquired deep understanding of Software Engineering, Data Structures, Algorithms, Database Management Systems (DBMS), and Web Technology. Completed capstone project on AI-driven web applications."
+    },
+    {
+      "degree": "DIPLOMA ENGINEERING - COMPUTER ENGINEERING",
+      "institution": "VALLABH BUDHI POLYTECHNIC, NAVSARI (GTU)",
+      "location": "NPE Campus, Bhanunagar, Eru-Aat Road, Ta., Di. Navsari, Jalalpore, Gujarat 396450, India",
+      "passingYear": "2020 Passout",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Interactive E-Commerce Platform",
+      "description": "A modern, responsive e-commerce web application featuring dynamic category filtering, smooth cart state animations, search functionality, and checkout simulations.",
+      "technologies": ["Next.js", "TypeScript", "React Context", "CSS Modules"],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imagePlaceholderColor": "linear-gradient(135deg, #FF3366 0%, #FF6633 100%)"
+    },
+    {
+      "title": "Developer Portfolio & Showroom",
+      "description": "A high-impact glassmorphic developer portfolio featuring rich CSS keyframe animations, scroll-spy navigation, Intersection Observer reveals, and WhatsApp messaging integrations.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Vanilla CSS",
+        "Intersection Observer"
+      ],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imagePlaceholderColor": "linear-gradient(135deg, #00F2FE 0%, #4FACFE 100%)"
+    },
+    {
+      "title": "Task Orchestration Dashboard",
+      "description": "A collaborative Kanban-style project management board with drag-and-drop animations, task prioritization tags, user activity logs, and persistent local storage.",
+      "technologies": [
+        "React.js",
+        "CSS Modules",
+        "HTML5 Drag & Drop",
+        "Local Storage"
+      ],
+      "githubUrl": "https://github.com",
+      "liveUrl": "https://example.com",
+      "imagePlaceholderColor": "linear-gradient(135deg, #7F00FF 0%, #E100FF 100%)"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Responsive Web Design",
+      "issuer": "freecodecamp",
+      "date": "Jul 2023",
+      "verificationUrl": "https://freecodecamp.org/certification/FCCkvp/responsive-web-design"
+    },
+    {
+      "title": "ReactJS for Beginners",
+      "issuer": "Simplilearn",
+      "date": "August 2023",
+      "verificationUrl": "https://simpli-web.app.link/e/DuVCrZijBCb"
+    },
+    {
+      "title": "JavaScript for Beginners",
+      "issuer": "Simplilearn",
+      "date": "August 2023",
+      "verificationUrl": "https://simpli-web.app.link/e/69ofWF2TwCb"
+    }
+  ]
+}
